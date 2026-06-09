@@ -1,0 +1,16 @@
+students = [
+    {"name": "Lakshmi", "marks": 85},
+    {"name": "Priya", "marks": 72},
+    {"name": "Kumar", "marks": 60}
+]
+
+for student in students:
+    if student["marks"] >= 80:
+        student["grade"] = "A"
+    elif student["marks"] >= 70:
+        student["grade"] = "B"
+    else:
+        student["grade"] = "C"
+
+for student in students:
+    print(student)
